@@ -1,0 +1,862 @@
+    1  cd ~
+    2  wsl -u root
+    3  exit
+    4  pwd
+    5  ls
+    6  mkdir 
+    7  mkdir Cloud
+    8  ls
+    9  cd Cloud
+   10  ls
+   11  pwd
+   12  cd ..
+   13  ls
+   14  pwd
+   15  mkdir Cloud hello.txt
+   16  Cloud hello.txt
+   17  pwd
+   18  cd Cloud
+   19  pwd
+   20  ls
+   21  mkdir hlo.txt
+   22  ls
+   23  touch hello.txt
+   24  ls
+   25  rmkdir hlo.txt
+   26  rmdir hlo.txt
+   27  ls
+   28  touch good.txt
+   29  touch bad.txt
+   30  rm bad.txt
+   31  ls
+   32  touch bad.txt
+   33  ls
+   34  cat good.txt
+   35  echo good.txt "Good morning"
+   36  cat good.txt
+   37  echo "Hello Users"
+   38  echo "Hello World" | tee -a hello.txt
+   39  cat hello.txt
+   40  echo "Good morning" | tee good.txt 
+   41  cat good.txt
+   42  echo "He is bad" | tee bad.txt
+   43  echo bad.txt
+   44  cd ..
+   45  cd ~
+   46  cd /
+   47  cd ..
+   48  cd ~
+   49  cd / 
+   50  pwd
+   51  cd ..
+   52  pwd
+   53  cd ~
+   54  pwd
+   55  cp good.txt bad.txt
+   56  cd Cloud
+   57  cp good.txt bad.txt
+   58  cat bad.txt
+   59  mv bad.txt wish.txt
+   60  ls
+   61  unmae
+   62  uname
+   63  locate hello.txt
+   64  cd ..
+   65  locate hello.txt
+   66  clear
+   67  history
+   68  man ls
+   69  man --help
+   70  whoami
+   71  locate good.txt
+   72  sudo groupmod developers
+   73  history
+   74  touch file.txt
+   75  vim
+   76  sudo apt install tree
+   77  sudo apt update 
+   78  sudo apt install tree
+   79  which tree
+   80  tree
+   81  sudo apt install tree
+   82  tree
+   83  sudo apt remove tree
+   84  tree
+   85  sudo apt install tree
+   86  tree
+   87  which tree
+   88  sudo apt update
+   89  sudo apt autoremove
+   90  apt show tree
+   91  history
+   92  mkdir pages
+   93  ls
+   94  cd pages
+   95  touch page1.txt
+   96  ls
+   97  cd ..
+   98  ls
+   99  pwd
+  100  cd pages
+  101  vim page1.txt
+  102  cat page1.txt
+  103  whoami
+  104  le -l
+  105  ls -l
+  106  sudo groupadd games
+  107  sudo groupadd members
+  108  sudo useradd -m rohan
+  109  sudo useradd -m Mohan
+  110  sudo useradd -m Sohan
+  111  sudo passwd Rohan
+  112  cd ..
+  113  sudo groupadd members
+  114  sudo useradd -m Rohan
+  115  sudo useradd -m Mohan
+  116  sudo useradd -m Sohan
+  117  sudo passwd Rohan
+  118  sudo passwd Mohan
+  119  sudo passwd Sohan
+  120  sudo passwd Sohan 
+  121  ls -l
+  122  ls
+  123  sudo usermod -aG members Rohan
+  124  sudo usermod -aG members Mohan
+  125  sudo usermod -aG members Sohan
+  126  groups Mohan
+  127  ls
+  128  ls -l
+  129  cd ../
+  130  cd ~
+  131  cd ..~
+  132  cd ..
+  133  groups Sohan
+  134  sudo chown Mohan
+  135  sudo chown Mohan members
+  136  sudo groupadd devs
+  137  ls -l
+  138  cd ~
+  139  cd ..
+  140  whoami
+  141  cd ruchi
+  142  cd hom
+  143  cd home
+  144  cd ..
+  145  ls
+  146  cd ..ruchi
+  147  cd .ruchi
+  148  cd ruchi
+  149  ls
+  150  mkdir member
+  151  ls
+  152  sudo groupadd member
+  153  sudo useradd one
+  154  sudo useradd two
+  155  sudo passwd one
+  156  sudo passwd two
+  157  ls -l
+  158  chown Reeta member
+  159  chown one member
+  160  gropus two
+  161  groups two
+  162  groups one
+  163  cd /home
+  164  whoami
+  165  sudo groupadd colors
+  166  sudo usedadd blue
+  167  sudo useradd blue
+  168  sudo useradd green
+  169  sudo useradd red
+  170  sudo passwd red
+  171  ls
+  172  groups green
+  173  sudo usermod -aG colors
+  174  sudo usermod -aG colors green
+  175  groups green
+  176  sudo usermod -aG colors blue
+  177  sudo usermod -aG colors red
+  178  groups blue
+  179  groups red
+  180  ls -l
+  181  cd colors
+  182  sudo groupadd colors
+  183  ls
+  184  ls -l
+  185  chown red colors
+  186  chgrp Rohan colors
+  187  chgrp colors Rohan
+  188  ls -l
+  189  whoami
+  190  id
+  191  groups
+  192  sudo usermod -aG colors ruchi
+  193  groups
+  194  whoami
+  195  groups
+  196  sudo useradd -m green
+  197  sudo usermod -aG green colors
+  198  sudo usermod -aG colors green
+  199  sudo usermod -aG colors bule
+  200  sudo usermod -aG colors blue
+  201  sudo usermod -aG colors red
+  202  groups green
+  203  groups blue
+  204  groups red
+  205  gropus
+  206  groups
+  207  ls -l
+  208  sudo useradd -m black
+  209  ls -l
+  210  sudo usermod -aG colors black
+  211  groups black
+  212  ls -l
+  213  chown ruchi colors
+  214  chown colors ruchi
+  215  whoami
+  216  sudo groupadd developers
+  217  sudo useradd rohan
+  218  groups rohan
+  219  usermod -aG developers rohan
+  220  sudo useradd ritik
+  221  sudo useradd -m ritik
+  222  sudo passwd ritik
+  223  sudo passwd rohan
+  224  cd /homw
+  225  cd /home
+  226  ls
+  227  sudo i
+  228  cd
+  229  sudo i
+  230  history
+  231  sudo -i
+  232  ps
+  233  ps -e
+  234  ps -A
+  235  ps -ef
+  236  ps -ef | more
+  237  ps -e | more
+  238  ps aux
+  239  ps aux | grep ngnix
+  240  ps -u root
+  241  ps -G developers
+  242  history
+  243  ps -G members
+  244  ps -ejH
+  245  ps ejH | more
+  246  ps -ejH | grep httpd
+  247  sleep 30s
+  248  ps -ef | grep sleep
+  249  kill -l
+  250  ps -ef | grep sleep
+  251  sleep 30s
+  252  ps -ef | grep sleep
+  253  kill 289
+  254  sleep 30s &
+  255  ps -ef | grep sleep
+  256  kill 310
+  257  ps -ef | grep sleep
+  258  sleep 50s &
+  259  ps -ef | grep sleep
+  260  kill -9 351
+  261  clear
+  262  jobs
+  263  sleep 20s 
+  264  jobs
+  265  fg
+  266  jobs
+  267  sleep 20s
+  268  bg
+  269  jobs
+  270  sleep 10s
+  271  ./text.sh
+  272  ./echo.sh
+  273  ls
+  274  ./hello.sh
+  275  ./file.sh
+  276  ./file.txt
+  277  ls
+  278  echo 'Hello World' > text.sh
+  279  /.text.sh
+  280  ./text.sh
+  281  chmod u+x text.sh
+  282  ./text.sh
+  283  echo 'echo Hello World' > text.sh
+  284  chmod u+x text.sh
+  285  ./text.sh
+  286  jobs
+  287  cat > text.sh << 'EOF'
+  288  for i in {1..5}
+  289  do 
+  290  echo "Hello World"
+  291  done
+  292  EOF
+  293  ./text.sh
+  294  jobs
+  295  clear
+  296  sleep 20s
+  297  ./text.sh
+  298  nano text.sh
+  299  cat text.sh
+  300  vim text.sh
+  301  cat text.sh
+  302  jobs
+  303  ./text.sh
+  304  jobs
+  305  fg %2
+  306  fg %3
+  307  jobs
+  308  bg %3
+  309  jobs
+  310  fg %1
+  311  jobs
+  312  clear
+  313  text.sh
+  314  ls
+  315  cd text.sh
+  316  cat text.sh
+  317  ./text.sh
+  318  ps -ef | grep text
+  319  ps -l 955
+  320  kill %1 
+  321  jobs
+  322  sed -i 'li #!/bin/bash' text.sh
+  323  sed -i '1i #!/bin/bash' text.sh
+  324  cat text.sh
+  325  ./text.sh
+  326  ps -ef | grep text
+  327  ps -l 1023
+  328  nice -n 10 text
+  329  nice -n 10 ./text.sh
+  330  ps -ef | grep text
+  331  ps -l 1067
+  332  kill 1023
+  333  ps -ef 
+  334  histoy
+  335  history
+  336  clear
+  337  ./text.sh
+  338  ps -ef | grep text
+  339  nice -n 10 text
+  340  noce -n 5 ./text
+  341  nice -n 5 ./text
+  342  nice -n 5 ./text.sh
+  343  ps -ef | grep text
+  344  ps -l text
+  345  ps -l 109
+  346  nice -n 5 109
+  347  nice -n 5 11
+  348  nice -n 5 ./text
+  349  nice -n 5 ./text.sh
+  350  jobs
+  351  kill %2
+  352  kill 2
+  353  clear
+  354  sleep 20s
+  355  clear
+  356  jobs
+  357  kill -9 1
+  358  history
+  359  kill %1
+  360  jobs
+  361  kill %3
+  362  jobs
+  363  clear
+  364  sleep 30s &
+  365  nice
+  366  nice -n 8 sleep
+  367  nice -n 8 sleep 30s
+  368  nice
+  369  ps -ef | grep sleep 30s &
+  370  lps -ef | grep sleep
+  371  ps -ef | grep sleep
+  372  ps -l
+  373  nice -n 8 496
+  374  renice -n 6 -p 496
+  375  nice
+  376  ps -l
+  377  ls
+  378  ./text.sh
+  379  ps -ef | grep .text.sh
+  380  ps -l 82
+  381  ps -l
+  382  jobs -l
+  383  pgrep -af .text.sh
+  384  nice
+  385  nice -n 6 .text.sh
+  386  nice -n 6 ./text.sh
+  387  nice
+  388  ps -ef | grep .text.sh
+  389  ps -l 82
+  390  renice -n 6 -p 82
+  391  nice
+  392  ps -ef | grep .text.sh
+  393  ps -l 82
+  394  nice
+  395  jobs
+  396  ./text.sh
+  397  ps -ef | grep .text.sh
+  398  ./text.sh
+  399  ps -ef | grep .text.sh
+  400  ./text.sh
+  401  ps -ef | grep .text.sh
+  402  pe -ef | grep .text.sh
+  403  ps -ef | grep .text.sh
+  404  nohup ./text.sh &
+  405  ps -ef | grep .text.sh
+  406  ./text.sh
+  407  nohup ./text.sh &
+  408  ps -ef | grep .text.sh
+  409  nohup ./text.sh &
+  410  ps -ef | grep text
+  411  ps -ef | grep text
+  412  ps -ef | grep .text.sh
+  413  ./text.sh
+  414  nohup ./text.sh
+  415  ./text.sh
+  416  nohup ./text.sh &
+  417  ps -ef | grep text
+  418  .text.sh
+  419  ./text.sh
+  420  ps -ef | grep text
+  421  ls -ltr
+  422  less nohup.out
+  423  df -h
+  424  df -h -Bk
+  425  df -h -Bg
+  426  df -h -Bm
+  427  du -h
+  428  du -h ./hello.txt
+  429  du -ahc ./hello.txt
+  430  du -ahc ./.cache
+  431  clear
+  432  free -h
+  433  free -h 2
+  434  free -s 2
+  435  free -s -c 3
+  436  free -s c 3
+  437  free -h -s 3
+  438  free -h -s -c 3
+  439  clear
+  440  free -h
+  441  free -h -s 2
+  442  fee -h -c 5
+  443  free -h -c 4
+  444  free -c 3
+  445  systemctl status fax
+  446  systemctl status ngnix
+  447  sudo nano /etc/wsl.conf
+  448  wsl--shutdown
+  449  wsl --shutdown
+  450  systemctl status
+  451  systemctl ngnix status
+  452  history
+  453  systemctl status fax
+  454  systemctl status
+  455  systemctl status dbus
+  456  systemctl stop dbus
+  457  systemctl status dbus
+  458  history
+  459  pwd
+  460  cd
+  461  whoami
+  462  date
+  463  time
+  464  date +%D
+  465  date +%T
+  466  date +%H:%M
+  467  date +%M:%S
+  468  ls
+  469  ls -lt
+  470  ls -ltr
+  471  clear
+  472  cat hello.txt
+  473  ls
+  474  cat pages
+  475  cat nohup.out
+  476  cat text.sh
+  477  clear
+  478  histrory
+  479  history
+  480  touch data.txt
+  481  vim data.txt
+  482  mkdir -p ~/practice && cd ~/practice
+  483  cat > dummy_data.csv << 'EOF'
+  484  id,name,email,department,city,salary_inr,joining_date,active
+  485  1,Aarav Sharma,aarav.sharma@example.com,Engineering,Delhi,850000,2021-03-15,true
+  486  2,Priya Verma,priya.verma@example.com,Marketing,Mumbai,620000,2020-07-01,true
+  487  3,Rohan Gupta,rohan.gupta@example.com,Sales,Pune,540000,2022-01-10,true
+  488  4,Sneha Iyer,sneha.iyer@example.com,HR,Chennai,580000,2019-11-25,true
+  489  5,Vikram Singh,vikram.singh@example.com,Finance,Jaipur,720000,2018-06-18,false
+  490  6,Ananya Das,ananya.das@example.com,Engineering,Kolkata,910000,2021-09-06,true
+  491  7,Karan Mehta,karan.mehta@example.com,Support,Ahmedabad,420000,2023-02-14,true
+  492  8,Neha Reddy,neha.reddy@example.com,Engineering,Hyderabad,980000,2020-04-20,true
+  493  9,Arjun Nair,arjun.nair@example.com,Sales,Kochi,560000,2022-08-01,false
+  494  10,Pooja Yadav,pooja.yadav@example.com,Marketing,Gurugram,640000,2021-12-13,true
+  495  11,Rahul Joshi,rahul.joshi@example.com,Finance,Indore,690000,2019-03-04,true
+  496  12,Isha Kapoor,isha.kapoor@example.com,Design,Bengaluru,760000,2022-05-23,true
+  497  13,Manish Kumar,manish.kumar@example.com,Support,Patna,390000,2023-07-17,true
+  498  14,Divya Pillai,divya.pillai@example.com,HR,Bengaluru,610000,2020-10-05,true
+  499  15,Siddharth Jain,siddharth.jain@example.com,Engineering,Noida,880000,2021-01-11,true
+  500  16,Meera Bhat,meera.bhat@example.com,Design,Mysuru,700000,2018-09-10,false
+  501  17,Amit Chauhan,amit.chauhan@example.com,Sales,Chandigarh,530000,2022-11-28,true
+  502  18,Ritika Sen,ritika.sen@example.com,Marketing,Kolkata,650000,2023-04-03,true
+  503  19,Deepak Mishra,deepak.mishra@example.com,Finance,Lucknow,740000,2019-08-19,true
+  504  20,Kavya Rao,kavya.rao@example.com,Engineering,Hyderabad,930000,2020-02-24,true
+  505  EOF
+  506  mv dummy_data.csv data.csv
+  507  ls
+  508  cd ..
+  509  ls
+  510  cat practice
+  511  cd practice
+  512  cat data.csv
+  513  less data.csv
+  514  more data.csv
+  515  clear
+  516  cat > data.csv << "EOF"
+  517  21,Nikhil Saxena,nikhil.saxena@example.com,Sales,Delhi,520000,2021-02-08,true
+  518  22,Shreya Ghosh,shreya.ghosh@example.com,Design,Kolkata,670000,2022-03-14,true
+  519  23,Varun Malhotra,varun.malhotra@example.com,Engineering,Gurugram,940000,2019-05-20,true
+  520  24,Tanvi Desai,tanvi.desai@example.com,Marketing,Surat,600000,2020-08-11,false
+  521  25,Harsh Agarwal,harsh.agarwal@example.com,Finance,Agra,710000,2018-12-03,true
+  522  26,Lakshmi Menon,lakshmi.menon@example.com,HR,Kochi,590000,2021-06-28,true
+  523  27,Gaurav Pandey,gaurav.pandey@example.com,Support,Kanpur,410000,2023-01-16,true
+  524  28,Simran Kaur,simran.kaur@example.com,Engineering,Amritsar,870000,2020-09-22,true
+  525  29,Abhishek Tiwari,abhishek.tiwari@example.com,Sales,Bhopal,550000,2022-04-05,true
+  526  30,Nandini Hegde,nandini.hegde@example.com,Design,Mangaluru,730000,2019-07-30,true
+  527  31,Sahil Arora,sahil.arora@example.com,Marketing,Chandigarh,630000,2021-10-18,false
+  528  32,Ritu Bansal,ritu.bansal@example.com,Finance,Rohtak,680000,2020-01-27,true
+  529  33,Aditya Kulkarni,aditya.kulkarni@example.com,Engineering,Pune,960000,2018-04-09,true
+  530  34,Swati Chatterjee,swati.chatterjee@example.com,HR,Kolkata,570000,2022-07-12,true
+  531  35,Mohit Sethi,mohit.sethi@example.com,Support,Faridabad,430000,2023-05-08,true
+  532  36,Anjali Shetty,anjali.shetty@example.com,Sales,Mumbai,610000,2019-02-19,true
+  533  37,Pranav Bhatt,pranav.bhatt@example.com,Engineering,Vadodara,820000,2021-11-02,true
+  534  38,Komal Thakur,komal.thakur@example.com,Marketing,Shimla,580000,2020-06-15,true
+  535  39,Yash Rathore,yash.rathore@example.com,Finance,Jodhpur,750000,2022-09-26,false
+  536  40,Bhavna Solanki,bhavna.solanki@example.com,Design,Rajkot,660000,2018-10-23,true
+  537  41,Tarun Khanna,tarun.khanna@example.com,Sales,Noida,570000,2021-04-13,true
+  538  42,Sakshi Dubey,sakshi.dubey@example.com,HR,Gwalior,540000,2023-03-06,true
+  539  43,Ankit Rawat,ankit.rawat@example.com,Engineering,Dehradun,890000,2019-09-17,true
+  540  44,Madhuri Patil,madhuri.patil@example.com,Support,Nagpur,440000,2020-12-01,true
+  541  45,Kunal Bose,kunal.bose@example.com,Marketing,Siliguri,620000,2022-02-21,true
+  542  46,Payal Choudhary,payal.choudhary@example.com,Finance,Udaipur,700000,2021-08-09,true
+  543  47,Rajat Sinha,rajat.sinha@example.com,Engineering,Ranchi,850000,2018-03-12,false
+  544  48,Aishwarya Krishnan,aishwarya.krishnan@example.com,Design,Chennai,780000,2020-05-04,true
+  545  49,Naveen Gowda,naveen.gowda@example.com,Sales,Bengaluru,590000,2019-01-28,true
+  546  50,Monika Dahiya,monika.dahiya@example.com,HR,Sonipat,560000,2022-10-10,true
+  547  51,Vivek Tripathi,vivek.tripathi@example.com,Support,Varanasi,400000,2023-06-19,true
+  548  52,Shalini Prasad,shalini.prasad@example.com,Engineering,Patna,830000,2021-07-05,true
+  549  53,Akash Goel,akash.goel@example.com,Finance,Meerut,720000,2020-03-23,true
+  550  54,Preeti Rana,preeti.rana@example.com,Marketing,Panipat,550000,2018-08-14,true
+  551  55,Sumit Dhillon,sumit.dhillon@example.com,Sales,Ludhiana,640000,2022-01-31,false
+  552  56,Jyoti Mahajan,jyoti.mahajan@example.com,Design,Jammu,690000,2019-06-11,true
+  553  57,Hemant Shukla,hemant.shukla@example.com,Engineering,Prayagraj,900000,2021-05-24,true
+  554  58,Rekha Subramanian,rekha.subramanian@example.com,HR,Coimbatore,630000,2020-11-09,true
+  555  59,Piyush Agnihotri,piyush.agnihotri@example.com,Support,Raipur,450000,2023-08-07,true
+  556  60,Garima Mittal,garima.mittal@example.com,Finance,Hisar,730000,2019-10-29,true
+  557  61,Ashish Negi,ashish.negi@example.com,Engineering,Haridwar,810000,2022-06-20,true
+  558  62,Namrata Pawar,namrata.pawar@example.com,Marketing,Nashik,610000,2018-01-15,true
+  559  63,Dhruv Chopra,dhruv.chopra@example.com,Sales,Delhi,580000,2021-09-27,false
+  560  64,Sunita Hooda,sunita.hooda@example.com,HR,Rewari,600000,2020-07-13,true
+  561  65,Lokesh Meena,lokesh.meena@example.com,Support,Kota,420000,2022-12-05,true
+  562  66,Trisha Banerjee,trisha.banerjee@example.com,Design,Durgapur,740000,2019-04-22,true
+  563  67,Saurabh Dixit,saurabh.dixit@example.com,Engineering,Lucknow,920000,2018-07-02,true
+  564  68,Vandana Nambiar,vandana.nambiar@example.com,Finance,Kozhikode,760000,2021-12-20,true
+  565  69,Mayank Srivastava,mayank.srivastava@example.com,Marketing,Gorakhpur,570000,2023-02-27,true
+  566  70,Charu Walia,charu.walia@example.com,Sales,Mohali,650000,2020-04-06,true
+  567  71,Imran Khan,imran.khan@example.com,Engineering,Aligarh,860000,2019-12-16,true
+  568  72,Fatima Sheikh,fatima.sheikh@example.com,Design,Bhopal,710000,2022-05-02,true
+  569  73,Joseph Mathew,joseph.mathew@example.com,Support,Thrissur,460000,2021-03-29,false
+  570  74,Harpreet Singh,harpreet.singh@example.com,Sales,Jalandhar,560000,2018-11-19,true
+  571  75,Geeta Rani,geeta.rani@example.com,HR,Karnal,530000,2020-02-10,true
+  572  76,Uday Shankar,uday.shankar@example.com,Finance,Mysuru,770000,2019-08-05,true
+  573  77,Pallavi Jha,pallavi.jha@example.com,Marketing,Muzaffarpur,590000,2022-08-29,true
+  574  78,Chetan Parmar,chetan.parmar@example.com,Engineering,Ahmedabad,840000,2021-01-25,true
+  575  79,Ruchi Khurana,ruchi.khurana@example.com,Design,Gurugram,790000,2023-04-17,true
+  576  80,Sanjay Yadav,sanjay.yadav@example.com,Support,Mahendragarh,430000,2020-10-26,true
+  577  81,Aman Verma,aman.verma@example.com,Sales,Ambala,540000,2019-03-18,true
+  578  82,Ishita Roy,ishita.roy@example.com,Engineering,Howrah,880000,2022-11-14,true
+  579  83,Dinesh Chauhan,dinesh.chauhan@example.com,Finance,Alwar,670000,2018-05-28,false
+  580  84,Kritika Sharma,kritika.sharma@example.com,HR,Jaipur,620000,2021-06-07,true
+  581  85,Rakesh Pillai,rakesh.pillai@example.com,Marketing,Kollam,640000,2020-08-31,true
+  582  86,Muskan Gupta,muskan.gupta@example.com,Support,Mathura,390000,2023-07-24,true
+  583  87,Parth Trivedi,parth.trivedi@example.com,Engineering,Gandhinagar,950000,2019-11-04,true
+  584  88,Sonal Kapadia,sonal.kapadia@example.com,Design,Surat,680000,2022-03-28,true
+  585  89,Vishal Rana,vishal.rana@example.com,Sales,Bhiwani,510000,2021-10-11,true
+  586  90,Anita Kumari,anita.kumari@example.com,Finance,Dhanbad,700000,2018-02-26,true
+  587  91,Kartik Iyengar,kartik.iyengar@example.com,Engineering,Bengaluru,990000,2020-01-06,true
+  588  92,Nisha Bajaj,nisha.bajaj@example.com,Marketing,Delhi,660000,2019-05-13,true
+  589  93,Suresh Babu,suresh.babu@example.com,Support,Madurai,470000,2022-07-18,false
+  590  94,Megha Oberoi,megha.oberoi@example.com,HR,Chandigarh,650000,2021-02-22,true
+  591  95,Ajay Phogat,ajay.phogat@example.com,Sales,Jhajjar,550000,2023-01-09,true
+  592  96,Radhika Joshi,radhika.joshi@example.com,Design,Pune,750000,2020-09-14,true
+  593  97,Neeraj Kaushik,neeraj.kaushik@example.com,Engineering,Faridabad,910000,2018-12-17,true
+  594  98,Shweta Mohanty,shweta.mohanty@example.com,Finance,Bhubaneswar,780000,2022-04-25,true
+  595  99,Rohit Bishnoi,rohit.bishnoi@example.com,Marketing,Bikaner,580000,2019-07-08,true
+  596  100,Diya Sengupta,diya.sengupta@example.com,Engineering,Kolkata,930000,2021-08-23,true
+  597  EOF
+  598  clear
+  599  less data.csv
+  600  more data.csv
+  601  clear
+  602  ls
+  603  cat data.scv
+  604  data.csv
+  605  cat data.csv
+  606  vim data.csv
+  607  clear
+  608  nano data.csv
+  609  cat data.csv
+  610  nano data.csv
+  611  cat data.csv
+  612  clear
+  613  history
+  614  clear
+  615  mkdir newFolder
+  616  ls
+  617  rmdir data.txt
+  618  rm data.txt
+  619  ls
+  620  cd practice
+  621  cd ..
+  622  cd practice
+  623  cd /practice
+  624  cd ~
+  625  cd /practice
+  626  cd practice
+  627  ls
+  628  cd ..
+  629  cd /practice/data.csv
+  630  cd practice/data.csv
+  631  cd ..
+  632  ls
+  633  cd ..
+  634  cd #
+  635  ls
+  636  pwd
+  637  cd ..
+  638  pwd
+  639  cd ..
+  640  pwd
+  641  cd ..
+  642  cd 
+  643  pwd
+  644  clear
+  645  ls
+  646  cd newFolder/
+  647  cd practice/
+  648  cd .. practice/
+  649  cd ..
+  650  cd ~/newFolder
+  651  mkdir newFolder1
+  652  cd ..
+  653  cd ~/newFolder/newFolder1
+  654  cd ../..
+  655  cd ..
+  656  ls
+  657  cd ~
+  658  ls
+  659  cp hello.txt /newFolder/newFolder1
+  660  cat hello.txt
+  661  less hello.txt
+  662  cat cloud
+  663  cd cloud
+  664  cd cloud/
+  665  ls
+  666  cd pages
+  667  ls
+  668  cat page1.txt
+  669  cd ..
+  670  cd text.sh
+  671  cat text.sh
+  672  cd practice
+  673  cd ..
+  674  cd member
+  675  ls
+  676  cd ..
+  677  cd hello.txt
+  678  ls
+  679  cd ..
+  680  cat file.txt
+  681  cd file.txt
+  682  cd Cloud
+  683  ls
+  684  cat hello.txt
+  685  cat good.txt
+  686  cat wish.txt
+  687  cp good.txt ../member
+  688  cd ..
+  689  ls
+  690  cd member
+  691  ls
+  692  history
+  693  ls
+  694  cd practice
+  695  ls
+  696  cp data.csv ../data1.csv
+  697  cd ..
+  698  ls
+  699  cat data1.csv
+  700  clear
+  701  ld
+  702  ls
+  703  head -6 data1.csv
+  704  tail -10 daa1.csv
+  705  tail -10 data.csv
+  706  clear
+  707  ls
+  708  file.txt
+  709  cat file.txt
+  710  cd file.txt
+  711  nano file.txt
+  712  cat file.txt
+  713  sort file.txt
+  714  clear
+  715  cat file.txt
+  716  sort -r file.txx
+  717  sort -r file.txt
+  718  clear
+  719  nano file.txt
+  720  cat file.txt
+  721  sort file.txt | uniq
+  722  clear
+  723  ls
+  724  cat file.txt
+  725  split -l 4 file.txt
+  726  ls
+  727  cat xaa
+  728  cat xab
+  729  cat xac
+  730  cat xad
+  731  clear
+  732  cat data1.csv
+  733  clear
+  734  grep "Mayank" "Jha" "Jaipur" data1.csv
+  735  grep "Jaipur"
+  736  grep "Jaipur" data1.csv
+  737  grep "Jha" data1.csv
+  738  grep "Mayank|Jaipur|Jha" data1.csv
+  739  grep Mayank|Jaipur|Jha data1.csv
+  740  egrep Mayank
+  741  egrep Mayank|Jaipur|Jha data1.csv
+  742  egrep "Mayank|Jaipur
+  743  egrep "Mayank|Jaipur|Jha" data1.csv
+  744  grep -e Mayank -e Jaipur -e Jha data1.csv
+  745  clear
+  746  ls
+  747  ls *.txt
+  748  ls *c
+  749  ls C*
+  750  ls *.csv
+  751  cd pages
+  752  ls
+  753  touch groups{1..10}
+  754  ls
+  755  mv groups group
+  756  mv groups{1..10}
+  757  cd ..
+  758  wc -l data1.csv
+  759  cmp file.txt text.sh
+  760  cmp Cloud member
+  761  cmp data1.txt hello.tx
+  762  cmp data1.csv hello.txt
+  763  cmp data1.txt file.txt
+  764  cmp data1.csv file.txt
+  765  clear
+  766  history grep cd
+  767  history | grep cd
+  768  clear
+  769  ls
+  770  cd practice
+  771  ls
+  772  cd ..
+  773  echo "Hello, This a practice folder"
+  774  ls --help
+  775  clear
+  776  man ls
+  777  which ls
+  778  bd
+  779  bc
+  780  cal
+  781  sudo apt install ncal
+  782  cal
+  783  cal May 2024
+  784  clear
+  785  uptime
+  786  script
+  787  ls
+  788  cat typrescript
+  789  cat typescript
+  790  clear
+  791  ls
+  792  gzip -k data1.csv
+  793  ls
+  794  rm data1.csv
+  795  ls
+  796  gunzip data1.csv.gz
+  797  ls
+  798  gzip -k data1.csv
+  799  ls
+  800  rm data1.csv
+  801  ls
+  802  gzip -D data1.csv.gz
+  803  gzip -d data1.csv.gz
+  804  ls
+  805  tar -czf compress.tar.gz practice/
+  806  ls
+  807  rmdir practice/
+  808  rm -rf practice/
+  809  ls
+  810  tar -xfz compress.tar.gz
+  811  tar -xzf compress.tar.gz
+  812  ls
+  813  clear
+  814  wget https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix
+  815  curl http://numbersapi.com/random
+  816  curl http://codesapi.com/random
+  817  clear
+  818  rpm -qa | grep ngnix
+  819  sudo apt install rpm
+  820  rpm -qa | grep ngnix
+  821  sudo apt install ngnix
+  822  rpm -qa | grep ubuntu
+  823  sudo rpm --initdb
+  824  rpm -qa | grep ngnix
+  825  rpm -qa | grep ubuntu
+  826  dnf list installed
+  827  sudo apt install dnf
+  828  clear
+  829  printenv\
+  830  printenv
+  831  clear
+  832  awk -F, {print #3} data1.csv
+  833  awk -F, '{print, #3}' data1.csv
+  834  awk -F, '{print $3,}' data1.csv
+  835  awk -F, '{print $3}' data1.csv
+  836  awk -F, '{print $4}' data1.csv
+  837  clear
+  838  hostname
+  839  ssh bandit0@bandit.labs.overthewire.org -p 2220
+  840  ssh bandit1@bandit.labs.overthewire.org -p 2220
+  841  ssh bandit2@bandit.labs.overthewire.org -p 2220
+  842  ssh bandit3@bandit.labs.overthewire.org -p 2220
+  843  ssh bandit4@bandit.labs.overthewire.org -p 2220
+  844  ssh bandit5@bandit.labs.overthewire.org -p 2220
+  845  history
+  846  mkdir -p ~/Cloud-Notes/Linux
+  847  ls
+  848  cd Cloud-Notes
+  849  ls
+  850  cat Linux
+  851  cd Linux
+  852  ls 
+  853  history > ~/Cloud-Notes/Linux/command-history.txt
+  854  ls
+  855  cat command-history.txt
+  856  cd ~
+  857  mv Cloud-Notes Cloud-Notes-temp
+  858  ls
+  859  git clone https://github.com/Ruchisharma0001/Cloud-Notes.git
+  860  cd Cloud-Notes
+  861  ls
+  862  history > Linux/command-history.txt
